@@ -8,12 +8,14 @@ The goals for the project are...
   * Key derivation mode (0.2.x)
   * Disable Memory mapping option (0.3.x)
   * raw output bytes option (0.3.x)
+  * Change the number of output bytes (0.4.x)
   * Keyed mode?
 
 
 
 ### For version 1.0.0
 * Refactor code to be easier to work with
+
 
 
 ### For version 1.x
@@ -26,7 +28,6 @@ The goals for the project are...
 ### For version 2.0.0
 * Refactor b3sum wrappers to keep alongside the library as a fallback and/or verification measure
 * Incorporate BLAKE3 Rust code as a library that can be packaged with the module
-
 
 
 
