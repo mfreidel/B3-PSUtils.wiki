@@ -1,21 +1,38 @@
 The goals for the project are...
 
-### For version 1.0.0
+### Up to version 1.0.0
 * Have a wrapper for all (or most) of b3sum's features
-  * ~Generate hash for a file~
-  * ~Generate hashes for multiple files~
-  * Generate hash for a string value
-  * Disable Memory mapping option
-  * raw output bytes option
-  * Key derivation mode?
+  * ~Generate hash for a file (0.1.0)~
+  * ~Generate hashes for multiple files (0.1.0)~
+  * Generate hash for a string value (0.2.x)
+  * Key derivation mode (0.2.x)
+  * Disable Memory mapping option (0.3.x)
+  * raw output bytes option (0.3.x)
   * Keyed mode?
-* Add some extra functionality that would be useful in scripts
-  * Compare two files
-  * Compare file hash to a known hash value
+
+
+
+### For version 1.0.0
+* Refactor code to be easier to work with
+
+
+### For version 1.x
+* Export a collection of hashes to a file
+* Compare two files
+* Compare file hash to a known hash value
 
 
 
 ### For version 2.0.0
+* Refactor b3sum wrappers to keep alongside the library as a fallback and/or verification measure
 * Incorporate BLAKE3 Rust code as a library that can be packaged with the module
-* Re-work b3sum wrappers to keep alongside the incorporated library as a fallback and/or verification measure
-* Add more PowerShell-specific functionality (TBD)
+
+
+
+
+### For version 2.x
+* Add Linux support
+* Add more PowerShell-specific functionality 
+  * (TBD)
+* Fun and experimental stuff
+  * (TBD)
