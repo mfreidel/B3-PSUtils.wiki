@@ -7,9 +7,9 @@ The goals for the project are...
   * Generate hash for a string value (0.2.x)
   * Key derivation mode (0.2.x)
   * Disable Memory mapping option (0.3.x)
-  * raw output bytes option (0.3.x)
-  * Change the number of output bytes (0.4.x)
-  * Keyed mode?
+  * Change the number of output bytes (0.3.x)
+  * raw output bytes option (0.4.x)
+  * Keyed mode (0.4.x)
 
 
 
@@ -19,6 +19,7 @@ The goals for the project are...
 
 
 ### For version 1.x
+* Add Linux support
 * Export a collection of hashes to a file
 * Compare two files
 * Compare file hash to a known hash value
@@ -32,7 +33,6 @@ The goals for the project are...
 
 
 ### For version 2.x
-* Add Linux support
 * Add more PowerShell-specific functionality 
   * (TBD)
 * Fun and experimental stuff
