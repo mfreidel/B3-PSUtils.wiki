@@ -4,8 +4,8 @@ The goals for the project are...
 * Have a wrapper for all (or most) of b3sum's features
   * ~Generate hash for a file (0.1.0)~
   * ~Generate hashes for multiple files (0.1.0)~
-  * Generate hash for a string value (0.2.x)
-  * Key derivation mode (0.2.x)
+  * ~Generate hash for a string value (0.2.x)~
+  * ~Key derivation mode (0.2.x)~
   * Disable Memory mapping option (0.3.x)
   * Change the number of output bytes (0.3.x)
   * raw output bytes option (0.4.x)
