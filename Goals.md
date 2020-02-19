@@ -6,8 +6,8 @@ The goals for the project are...
   * ~Generate hashes for multiple files (0.1.0)~
   * ~Generate hash for a string value (0.2.x)~
   * ~Key derivation mode (0.2.x)~
-  * Disable Memory mapping option (0.3.x)
-  * Change the number of output bytes (0.3.x)
+  * ~Disable Memory mapping option (0.3.x)~
+  * ~Change the number of output bytes (0.3.x)~
   * raw output bytes option (0.4.x)
   * Keyed mode (0.4.x)
 
